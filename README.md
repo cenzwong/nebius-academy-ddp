@@ -85,7 +85,7 @@ computeinstance-e00r2v341f0f616jjq   Ready    <none>   4m59s   v1.33.7
 
 As delivarble from this step prepare node-group config in following format:
 ```
-nebius mk8s node-group get --id mk8snodegroup-e00yvcwxdfppmr13ef --format json | jq '{metadata, spec}'
+nebius mk8s node-group get --id mk8snodegroup-e00czcp63hnrqk76g5 --format json | jq '{metadata, spec}'
 ```
 
 ---

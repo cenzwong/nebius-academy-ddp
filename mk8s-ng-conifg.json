@@ -1,13 +1,14 @@
 {
   "metadata": {
-    "id": "mk8snodegroup-e00yvcwxdfppmr13ef",
+    "id": "mk8snodegroup-e00czcp63hnrqk76g5",
     "parent_id": "mk8scluster-e00e1dtmp0df6trfck",
-    "name": "olive-possum-node-group-6",
+    "name": "blush-beetle-node-group-6",
     "resource_version": "1",
-    "created_at": "2026-05-08T22:01:51Z",
-    "updated_at": "2026-05-08T22:01:51Z"
+    "created_at": "2026-05-09T00:06:20Z",
+    "updated_at": "2026-05-09T00:06:20Z"
   },
   "spec": {
+    "version": "1.33",
     "fixed_node_count": "2",
     "template": {
       "resources": {
@@ -19,6 +20,10 @@
         "block_size_bytes": "4096",
         "type": "NETWORK_SSD"
       },
+      "gpu_settings": {
+        "drivers_preset": "cuda13.0"
+      },
+      "os": "ubuntu24.04",
       "network_interfaces": [
         {
           "public_ip_address": {},
@@ -26,7 +31,7 @@
         }
       ],
       "cloud_init_user_data": "users:\n - name: cenzwong\n   sudo: ALL=(ALL) NOPASSWD:ALL\n   shell: /bin/bash\n   ssh_authorized_keys:\n    - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID3nLL7m+EItXpmorg/c3yeVddXqmMcj+5uB1p+wUg4u cenzwong@Cenzs-MacBook-Air.local\n",
-      "service_account_id": "serviceaccount-e00ahe19r4yxrwmhbr",
+      "service_account_id": "serviceaccount-e00em1anwqe5kdqp4y",
       "reservation_policy": {}
     }
   }
