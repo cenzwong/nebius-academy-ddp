@@ -3,11 +3,12 @@ name: nebius-ddp-training
 workdir: .
 
 resources:
-  infra: k8s/akademy-test-mk8s
+  # infra: k8s/mk8scluster-e00e1dtmp0df6trfck
+  infra: k8s/cenz-nebius-cluster-1
   accelerators: "H100:1"
   memory: "60+"
-  image_id: docker:cr.eu-north1.nebius.cloud/e00g98qe9694ryna8e/nebius-trainer:v3
-
+  image_id: docker:cr.eu-north1.nebius.cloud/e00jbzt3d5ka8fnps0/nebius-trainer:v1
+                                                                                                                                                                                                                                                                                        
 num_nodes: 2
 
 envs:

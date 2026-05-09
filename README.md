@@ -56,8 +56,16 @@ Provision a Nebius Managed Kubernetes (mk8s) cluster with a single nodegroup usi
 
 ```bash
 nebius mk8s cluster get-credentials \
-  --id <YOUR_CLUSTER_ID> \
+  --id mk8scluster-e00e1dtmp0df6trfck \
   --external \
+  --kubeconfig ~/.kube/config
+```
+
+```bash
+nebius mk8s cluster get-credentials \
+  --id mk8scluster-e00e1dtmp0df6trfck \
+  --external \
+  --force \
   --kubeconfig ~/.kube/config
 ```
 
@@ -77,7 +85,7 @@ computeinstance-e00r2v341f0f616jjq   Ready    <none>   4m59s   v1.33.7
 
 As delivarble from this step prepare node-group config in following format:
 ```
-nebius mk8s node-group get --id <node-group-id> --format json | jq '{metadata, spec}'
+nebius mk8s node-group get --id mk8snodegroup-e00yvcwxdfppmr13ef --format json | jq '{metadata, spec}'
 ```
 
 ---
@@ -104,6 +112,11 @@ then configure the local `sky` CLI to talk to it.
 curl -LsSf https://astral.sh/uv/install.sh | sh
 uv tool install --with pip "skypilot[nebius]"
 sky api login -e "https://<your_api_server_public_endpoint>"
+sky check nebius
+```
+
+```bash
+sky api login -e "https://public-e00-n90k0gwdj4t098p-dnm628sdnpbyrkn-skypilot.gw.msp.eu-north1.nebius.cloud"
 sky check nebius
 ```
 
@@ -176,13 +189,22 @@ nebius registry configure-helper
 
 ```bash
 # Build from Dockerfile in the local directory
-docker build -t <registry>/nebius-trainer:v1 .
+docker build --platform linux/amd64 -t cr.eu-north1.nebius.cloud/e00jbzt3d5ka8fnps0/nebius-trainer:v1 .
 # Push to Nebius Container Registry (or any registry your cluster can pull from)
-docker push <registry>/nebius-trainer:v1
+docker push cr.eu-north1.nebius.cloud/e00jbzt3d5ka8fnps0/nebius-trainer:v1
+```
+
+```bash
+# Tag the built image with the Nebius registry endpoint
+docker tag cenz-nebius-registry/nebius-trainer:v1 cr.eu-north1.nebius.cloud/e00jbzt3d5ka8fnps0/nebius-trainer:v1
+
+# Push the image to the Nebius registry
+docker push cr.eu-north1.nebius.cloud/e00jbzt3d5ka8fnps0/nebius-trainer:v1
 ```
 
 > **Hint:** Nebius Container Registry endpoint looks like:
 > `cr.<region>.nebius.cloud/<registry-id>/`
+> `cr.eu-north1.nebius.cloud/e00jbzt3d5ka8fnps0/`
 
 ---
 

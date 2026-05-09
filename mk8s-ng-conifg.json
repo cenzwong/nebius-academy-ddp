@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "id": "mk8snodegroup-e00yvcwxdfppmr13ef",
+    "parent_id": "mk8scluster-e00e1dtmp0df6trfck",
+    "name": "olive-possum-node-group-6",
+    "resource_version": "1",
+    "created_at": "2026-05-08T22:01:51Z",
+    "updated_at": "2026-05-08T22:01:51Z"
+  },
+  "spec": {
+    "fixed_node_count": "2",
+    "template": {
+      "resources": {
+        "platform": "gpu-h100-sxm",
+        "preset": "1gpu-16vcpu-200gb"
+      },
+      "boot_disk": {
+        "size_gibibytes": "200",
+        "block_size_bytes": "4096",
+        "type": "NETWORK_SSD"
+      },
+      "network_interfaces": [
+        {
+          "public_ip_address": {},
+          "subnet_id": "vpcsubnet-e00wtfcqeyn1mszmda"
+        }
+      ],
+      "cloud_init_user_data": "users:\n - name: cenzwong\n   sudo: ALL=(ALL) NOPASSWD:ALL\n   shell: /bin/bash\n   ssh_authorized_keys:\n    - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID3nLL7m+EItXpmorg/c3yeVddXqmMcj+5uB1p+wUg4u cenzwong@Cenzs-MacBook-Air.local\n",
+      "service_account_id": "serviceaccount-e00ahe19r4yxrwmhbr",
+      "reservation_policy": {}
+    }
+  }
+}

@@ -1,0 +1,1527 @@
+[33mTailing logs of the last job on cluster 'ddp-run'...[0m
+Job ID not provided. Streaming the logs of the latest job.
+[2m├── [0m[2mWaiting for task resources on 2 nodes.[0m
+[2m└── [0mJob started. Streaming logs... [2m(Ctrl-C to exit log streaming; job will not be killed)[0m
+[36m(setup pid=3913)[0m Setup complete
+[36m(setup pid=3913)[0m Sat May  9 00:15:33 2026       
+[36m(setup pid=3913)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3913)[0m | NVIDIA-SMI 580.126.09             Driver Version: 580.126.09     CUDA Version: 13.1     |
+[36m(setup pid=3913)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3913)[0m | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+[36m(setup pid=3913)[0m | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+[36m(setup pid=3913)[0m |                                         |                        |               MIG M. |
+[36m(setup pid=3913)[0m |=========================================+========================+======================|
+[36m(setup pid=3913)[0m |   0  NVIDIA H100 80GB HBM3          On  |   00000000:8D:00.0 Off |                    0 |
+[36m(setup pid=3913)[0m | N/A   26C    P0             70W /  700W |       0MiB /  81559MiB |      0%      Default |
+[36m(setup pid=3913)[0m |                                         |                        |             Disabled |
+[36m(setup pid=3913)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3913)[0m 
+[36m(setup pid=3913)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3913)[0m | Processes:                                                                              |
+[36m(setup pid=3913)[0m |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+[36m(setup pid=3913)[0m |        ID   ID                                                               Usage      |
+[36m(setup pid=3913)[0m |=========================================================================================|
+[36m(setup pid=3913)[0m |  No running processes found                                                             |
+[36m(setup pid=3913)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3629, ip=10.0.80.131)[0m Setup complete
+[36m(setup pid=3629, ip=10.0.80.131)[0m Sat May  9 00:15:34 2026       
+[36m(setup pid=3629, ip=10.0.80.131)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3629, ip=10.0.80.131)[0m | NVIDIA-SMI 580.126.09             Driver Version: 580.126.09     CUDA Version: 13.1     |
+[36m(setup pid=3629, ip=10.0.80.131)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3629, ip=10.0.80.131)[0m | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+[36m(setup pid=3629, ip=10.0.80.131)[0m | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+[36m(setup pid=3629, ip=10.0.80.131)[0m |                                         |                        |               MIG M. |
+[36m(setup pid=3629, ip=10.0.80.131)[0m |=========================================+========================+======================|
+[36m(setup pid=3629, ip=10.0.80.131)[0m |   0  NVIDIA H100 80GB HBM3          On  |   00000000:8D:00.0 Off |                    0 |
+[36m(setup pid=3629, ip=10.0.80.131)[0m | N/A   28C    P0             70W /  700W |       0MiB /  81559MiB |      0%      Default |
+[36m(setup pid=3629, ip=10.0.80.131)[0m |                                         |                        |             Disabled |
+[36m(setup pid=3629, ip=10.0.80.131)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3629, ip=10.0.80.131)[0m 
+[36m(setup pid=3629, ip=10.0.80.131)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3629, ip=10.0.80.131)[0m | Processes:                                                                              |
+[36m(setup pid=3629, ip=10.0.80.131)[0m |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+[36m(setup pid=3629, ip=10.0.80.131)[0m |        ID   ID                                                               Usage      |
+[36m(setup pid=3629, ip=10.0.80.131)[0m |=========================================================================================|
+[36m(setup pid=3629, ip=10.0.80.131)[0m |  No running processes found                                                             |
+[36m(setup pid=3629, ip=10.0.80.131)[0m +-----------------------------------------------------------------------------------------+
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ++ echo '10.0.51.69
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 10.0.80.131'
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ++ head -n 1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + MASTER_ADDR=10.0.51.69
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + MASTER_PORT=29500
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo SKYPILOT_NODE_RANK=1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m SKYPILOT_NODE_RANK=1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo SKYPILOT_NUM_NODES=2
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m SKYPILOT_NUM_NODES=2
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo SKYPILOT_NODE_IPS:
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m SKYPILOT_NODE_IPS:
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo '10.0.51.69
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 10.0.80.131'
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 10.0.51.69
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 10.0.80.131
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo MASTER_ADDR=10.0.51.69
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m MASTER_ADDR=10.0.51.69
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ++ pwd
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + echo PWD=/root/sky_workdir
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m PWD=/root/sky_workdir
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + test -f train.py
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + torchrun --nproc_per_node=1 --nnodes=2 --node_rank=1 --master_addr=10.0.51.69 --master_port=29500 train.py
+[36m(head, rank=0, pid=3913)[0m ++ echo '10.0.51.69
+[36m(head, rank=0, pid=3913)[0m 10.0.80.131'
+[36m(head, rank=0, pid=3913)[0m ++ head -n 1
+[36m(head, rank=0, pid=3913)[0m + MASTER_ADDR=10.0.51.69
+[36m(head, rank=0, pid=3913)[0m + MASTER_PORT=29500
+[36m(head, rank=0, pid=3913)[0m + echo SKYPILOT_NODE_RANK=0
+[36m(head, rank=0, pid=3913)[0m SKYPILOT_NODE_RANK=0
+[36m(head, rank=0, pid=3913)[0m + echo SKYPILOT_NUM_NODES=2
+[36m(head, rank=0, pid=3913)[0m SKYPILOT_NUM_NODES=2
+[36m(head, rank=0, pid=3913)[0m + echo SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(head, rank=0, pid=3913)[0m SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(head, rank=0, pid=3913)[0m + echo SKYPILOT_NODE_IPS:
+[36m(head, rank=0, pid=3913)[0m SKYPILOT_NODE_IPS:
+[36m(head, rank=0, pid=3913)[0m + echo '10.0.51.69
+[36m(head, rank=0, pid=3913)[0m 10.0.80.131'
+[36m(head, rank=0, pid=3913)[0m 10.0.51.69
+[36m(head, rank=0, pid=3913)[0m 10.0.80.131
+[36m(head, rank=0, pid=3913)[0m + echo MASTER_ADDR=10.0.51.69
+[36m(head, rank=0, pid=3913)[0m MASTER_ADDR=10.0.51.69
+[36m(head, rank=0, pid=3913)[0m ++ pwd
+[36m(head, rank=0, pid=3913)[0m + echo PWD=/root/sky_workdir
+[36m(head, rank=0, pid=3913)[0m PWD=/root/sky_workdir
+[36m(head, rank=0, pid=3913)[0m + test -f train.py
+[36m(head, rank=0, pid=3913)[0m + torchrun --nproc_per_node=1 --nnodes=2 --node_rank=0 --master_addr=10.0.51.69 --master_port=29500 train.py
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m /usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m   Overriding a previously registered kernel for the same operator and the same dispatch key
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m   operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m     registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m   dispatch key: ADInplaceOrView
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m   previous kernel: no debug info
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m        new kernel: registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922 (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m   self.m.impl(
+[36m(head, rank=0, pid=3913)[0m /usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+[36m(head, rank=0, pid=3913)[0m   Overriding a previously registered kernel for the same operator and the same dispatch key
+[36m(head, rank=0, pid=3913)[0m   operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+[36m(head, rank=0, pid=3913)[0m     registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+[36m(head, rank=0, pid=3913)[0m   dispatch key: ADInplaceOrView
+[36m(head, rank=0, pid=3913)[0m   previous kernel: no debug info
+[36m(head, rank=0, pid=3913)[0m        new kernel: registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922 (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+[36m(head, rank=0, pid=3913)[0m   self.m.impl(
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m [Rank 1] Loading model: facebook/opt-2.7b
+[36m(head, rank=0, pid=3913)[0m [NCCL] Distributed training initialised
+[36m(head, rank=0, pid=3913)[0m [NCCL] World size: 2
+[36m(head, rank=0, pid=3913)[0m [NCCL] Backend: nccl
+[36m(head, rank=0, pid=3913)[0m [NCCL] Master addr: 10.0.51.69
+[36m(head, rank=0, pid=3913)[0m [NCCL] Master port: 29500
+[36m(head, rank=0, pid=3913)[0m [Rank 0] Loading model: facebook/opt-2.7b
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(head, rank=0, pid=3913)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m /usr/local/lib/python3.12/dist-packages/transformers/models/gpt2/tokenization_gpt2.py:110: DeprecationWarning: Deprecated in 0.9.0: BPE.__init__ will not create from files anymore, try `BPE.from_file` instead
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m   BPE(
+[36m(head, rank=0, pid=3913)[0m /usr/local/lib/python3.12/dist-packages/transformers/models/gpt2/tokenization_gpt2.py:110: DeprecationWarning: Deprecated in 0.9.0: BPE.__init__ will not create from files anymore, try `BPE.from_file` instead
+[36m(head, rank=0, pid=3913)[0m   BPE(
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 54658.21it/s]
+[36m(head, rank=0, pid=3913)[0m 
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 517/517 [00:00<00:00, 58196.38it/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 636491.99 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 1240986.74 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 987389.37 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 637224.22 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 1320459.01 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 944742.29 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:   0%|          | 0/36718 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:   3%|▎         | 1000/36718 [00:00<00:04, 7824.52 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:   5%|▌         | 2000/36718 [00:00<00:04, 7919.97 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:   0%|          | 0/36718 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:   8%|▊         | 3000/36718 [00:00<00:03, 8545.49 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:   3%|▎         | 1000/36718 [00:00<00:04, 7844.94 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  11%|█         | 4000/36718 [00:00<00:03, 8714.60 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:   5%|▌         | 2000/36718 [00:00<00:04, 7731.04 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  16%|█▋        | 6000/36718 [00:00<00:03, 9484.19 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:   8%|▊         | 3000/36718 [00:00<00:04, 8302.44 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  19%|█▉        | 7000/36718 [00:00<00:03, 8871.93 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  11%|█         | 4000/36718 [00:00<00:03, 8410.07 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  22%|██▏       | 8000/36718 [00:00<00:03, 8720.60 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  16%|█▋        | 6000/36718 [00:00<00:03, 9162.15 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  25%|██▍       | 9000/36718 [00:01<00:03, 8797.24 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  19%|█▉        | 7000/36718 [00:00<00:03, 8584.66 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  27%|██▋       | 10000/36718 [00:01<00:03, 8865.69 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  22%|██▏       | 8000/36718 [00:00<00:03, 8422.97 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  30%|██▉       | 11000/36718 [00:01<00:02, 8831.12 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  33%|███▎      | 12000/36718 [00:01<00:02, 8911.28 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  25%|██▍       | 9000/36718 [00:01<00:03, 8524.45 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  35%|███▌      | 13000/36718 [00:01<00:02, 8808.37 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  27%|██▋       | 10000/36718 [00:01<00:03, 8533.92 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  38%|███▊      | 14000/36718 [00:01<00:02, 8952.76 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  30%|██▉       | 11000/36718 [00:01<00:03, 8468.85 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  41%|████      | 15000/36718 [00:01<00:02, 9075.38 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  33%|███▎      | 12000/36718 [00:01<00:02, 8575.03 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  35%|███▌      | 13000/36718 [00:01<00:02, 8422.01 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  44%|████▎     | 16000/36718 [00:01<00:02, 8755.48 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  38%|███▊      | 14000/36718 [00:01<00:02, 8584.27 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  46%|████▋     | 17000/36718 [00:01<00:02, 8720.29 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  49%|████▉     | 18000/36718 [00:02<00:02, 8769.74 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  41%|████      | 15000/36718 [00:01<00:02, 8666.81 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  52%|█████▏    | 19000/36718 [00:02<00:01, 9017.56 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  44%|████▎     | 16000/36718 [00:01<00:02, 8332.50 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  54%|█████▍    | 20000/36718 [00:02<00:01, 9048.65 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  46%|████▋     | 17000/36718 [00:02<00:02, 8372.34 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  57%|█████▋    | 21000/36718 [00:02<00:01, 8883.38 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  49%|████▉     | 18000/36718 [00:02<00:02, 8452.07 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  60%|█████▉    | 22000/36718 [00:02<00:01, 8762.33 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  52%|█████▏    | 19000/36718 [00:02<00:02, 8705.03 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  54%|█████▍    | 20000/36718 [00:02<00:01, 8706.17 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  63%|██████▎   | 23000/36718 [00:02<00:01, 9018.62 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  68%|██████▊   | 25000/36718 [00:02<00:01, 9609.79 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  57%|█████▋    | 21000/36718 [00:02<00:01, 8564.08 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  71%|███████   | 26000/36718 [00:02<00:01, 9443.03 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  60%|█████▉    | 22000/36718 [00:02<00:01, 8422.92 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  74%|███████▎  | 27000/36718 [00:03<00:01, 9008.78 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  63%|██████▎   | 23000/36718 [00:02<00:01, 8653.93 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  68%|██████▊   | 25000/36718 [00:02<00:01, 9187.00 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  76%|███████▋  | 28000/36718 [00:03<00:00, 8779.57 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  71%|███████   | 26000/36718 [00:03<00:01, 9061.05 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  79%|███████▉  | 29000/36718 [00:03<00:01, 6248.46 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  74%|███████▎  | 27000/36718 [00:03<00:01, 8635.65 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  76%|███████▋  | 28000/36718 [00:03<00:01, 8416.36 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  82%|████████▏ | 30000/36718 [00:03<00:00, 6820.46 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  84%|████████▍ | 31000/36718 [00:03<00:00, 6659.44 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  87%|████████▋ | 32000/36718 [00:03<00:00, 7034.55 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  79%|███████▉  | 29000/36718 [00:03<00:00, 8672.50 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  90%|████████▉ | 33000/36718 [00:03<00:00, 7321.73 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  82%|████████▏ | 30000/36718 [00:03<00:01, 5714.21 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  93%|█████████▎| 34000/36718 [00:04<00:00, 7614.35 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  84%|████████▍ | 31000/36718 [00:03<00:00, 6068.14 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  95%|█████████▌| 35000/36718 [00:04<00:00, 8059.90 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  87%|████████▋ | 32000/36718 [00:03<00:00, 6508.25 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  90%|████████▉ | 33000/36718 [00:04<00:00, 6860.28 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  93%|█████████▎| 34000/36718 [00:04<00:00, 7170.80 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  95%|█████████▌| 35000/36718 [00:04<00:00, 7613.72 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing train dataset:  98%|█████████▊| 36000/36718 [00:04<00:00, 8118.95 examples/s]
+Tokenizing train dataset: 100%|██████████| 36718/36718 [00:05<00:00, 7309.37 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+[36m(head, rank=0, pid=3913)[0m Tokenizing train dataset:  98%|█████████▊| 36000/36718 [00:04<00:00, 7654.12 examples/s]
+Tokenizing train dataset: 100%|██████████| 36718/36718 [00:04<00:00, 7752.84 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:   0%|          | 0/23767 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:   0%|          | 0/23767 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:   8%|▊         | 2000/23767 [00:00<00:01, 13623.84 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:   8%|▊         | 2000/23767 [00:00<00:01, 13294.30 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  17%|█▋        | 4000/23767 [00:00<00:01, 14932.65 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  17%|█▋        | 4000/23767 [00:00<00:01, 14148.10 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  25%|██▌       | 6000/23767 [00:00<00:01, 14604.60 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  25%|██▌       | 6000/23767 [00:00<00:01, 13634.45 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  34%|███▎      | 8000/23767 [00:00<00:01, 14729.09 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  34%|███▎      | 8000/23767 [00:00<00:01, 13541.14 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  42%|████▏     | 10000/23767 [00:00<00:00, 14673.97 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  42%|████▏     | 10000/23767 [00:00<00:01, 13481.43 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  50%|█████     | 12000/23767 [00:00<00:00, 14517.21 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  50%|█████     | 12000/23767 [00:00<00:00, 13318.32 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  59%|█████▉    | 14000/23767 [00:00<00:00, 14560.35 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  59%|█████▉    | 14000/23767 [00:01<00:00, 13467.23 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  67%|██████▋   | 16000/23767 [00:01<00:00, 15176.49 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  67%|██████▋   | 16000/23767 [00:01<00:00, 14007.02 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  76%|███████▌  | 18000/23767 [00:01<00:00, 14707.66 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  76%|███████▌  | 18000/23767 [00:01<00:00, 13526.49 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  84%|████████▍ | 20000/23767 [00:01<00:00, 14796.07 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks:  93%|█████████▎| 22000/23767 [00:01<00:00, 14442.32 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  84%|████████▍ | 20000/23767 [00:01<00:00, 13657.98 examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks:  93%|█████████▎| 22000/23767 [00:01<00:00, 13377.68 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 14335.97 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 12212.81 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+[36m(head, rank=0, pid=3913)[0m Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 13337.50 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:02<00:00, 11646.68 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing validation dataset:   0%|          | 0/3760 [00:00<?, ? examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing validation dataset:   0%|          | 0/3760 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing validation dataset:  27%|██▋       | 1000/3760 [00:00<00:00, 9564.86 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing validation dataset:  53%|█████▎    | 2000/3760 [00:00<00:00, 8604.33 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing validation dataset:  27%|██▋       | 1000/3760 [00:00<00:00, 9124.76 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Tokenizing validation dataset:  80%|███████▉  | 3000/3760 [00:00<00:00, 8415.43 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 8147.38 examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m 
+[36m(head, rank=0, pid=3913)[0m Tokenizing validation dataset:  53%|█████▎    | 2000/3760 [00:00<00:00, 8178.21 examples/s]
+[36m(head, rank=0, pid=3913)[0m Tokenizing validation dataset:  80%|███████▉  | 3000/3760 [00:00<00:00, 8032.91 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 8124.56 examples/s]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing validation tokens into 512-token blocks:   0%|          | 0/2461 [00:00<?, ? examples/s]
+[36m(head, rank=0, pid=3913)[0m Packing validation tokens into 512-token blocks:   0%|          | 0/2461 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m Packing validation tokens into 512-token blocks:  81%|████████▏ | 2000/2461 [00:00<00:00, 13318.10 examples/s]
+Packing validation tokens into 512-token blocks: 100%|██████████| 2461/2461 [00:00<00:00, 9320.02 examples/s] 
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m [transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+[36m(head, rank=0, pid=3913)[0m Packing validation tokens into 512-token blocks:  81%|████████▏ | 2000/2461 [00:00<00:00, 13196.84 examples/s]
+Packing validation tokens into 512-token blocks: 100%|██████████| 2461/2461 [00:00<00:00, 12467.61 examples/s]
+[36m(head, rank=0, pid=3913)[0m [transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO cudaDriverVersion 13010
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO cudaDriverVersion 13010
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/Plugin: Loaded net plugin NCCL RDMA Plugin v11 (v11)
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/Plugin: Loaded collnet plugin SHARP (v11)
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Successfully loaded external network plugin /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Plugin Path : /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO P2P plugin v11 IBext_v11
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/IB : No device found.
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.0.51.69<0>
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Failed to initialize NET plugin IBext_v11
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/IB : No device found.
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.0.51.69<0>
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Failed to initialize NET plugin IB
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/Socket : Using [0]eth0:10.0.51.69<0>
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Initialized NET plugin Socket
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Assigned NET plugin Socket to comm
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Using network Socket
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO ncclCommInitRankConfig comm 0x124060d0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xf820dab05e29f105 - Init START
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO RAS client listening socket at ::1<28028>
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-15. (GPU affinity = 0-15 ; CPU affinity = 0-15).
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO comm 0x124060d0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Channel 00/02 : 0 1
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Channel 01/02 : 0 1
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] -1/-1/-1->0->1
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO P2P Chunksize set to 131072
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21900 [0] NCCL INFO [Proxy Service] Device 0 CPU core 2
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21901 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 13
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO CC Off, workFifoBytes 1048576
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO ncclCommInitRankConfig comm 0x124060d0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xf820dab05e29f105 - Init COMPLETE
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 2 total 0.30 (kernels 0.29, alloc 0.00, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21900 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21902 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 10
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x72cb1c013fb0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21900 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x72cb1c014028
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21900 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x72cb1c0140a0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:21900 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x72cb1c014118
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/Plugin: Loaded net plugin NCCL RDMA Plugin v11 (v11)
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/Plugin: Loaded collnet plugin SHARP (v11)
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Successfully loaded external network plugin /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Plugin Path : /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO P2P plugin v11 IBext_v11
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/IB : No device found.
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.0.80.131<0>
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Failed to initialize NET plugin IBext_v11
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/IB : No device found.
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.0.80.131<0>
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Failed to initialize NET plugin IB
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/Socket : Using [0]eth0:10.0.80.131<0>
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Initialized NET plugin Socket
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Assigned NET plugin Socket to comm
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Using network Socket
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO ncclCommInitRankConfig comm 0x131103d0 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xf820dab05e29f105 - Init START
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO RAS client listening socket at ::1<28028>
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-15. (GPU affinity = 0-15 ; CPU affinity = 0-15).
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO comm 0x131103d0 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] 0/-1/-1->1->-1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO P2P Chunksize set to 131072
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16694 [0] NCCL INFO [Proxy Service] Device 0 CPU core 11
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16695 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 12
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO ncclCommInitRankConfig comm 0x131103d0 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xf820dab05e29f105 - Init COMPLETE
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 2 total 0.29 (kernels 0.28, alloc 0.00, bootstrap 0.01, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16694 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16696 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 4
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f3ba400dee0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16694 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f3ba400df58
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16694 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f3ba400dfd0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:16694 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7f3ba400e048
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/500 [00:00<?, ?it/s]
+[36m(head, rank=0, pid=3913)[0m   0%|          | 1/500 [00:07<58:31,  7.04s/it]
+[36m(head, rank=0, pid=3913)[0m   0%|          | 2/500 [00:12<51:34,  6.21s/it]
+[36m(head, rank=0, pid=3913)[0m   1%|          | 3/500 [00:18<49:21,  5.96s/it]
+[36m(head, rank=0, pid=3913)[0m   1%|          | 4/500 [00:23<47:33,  5.75s/it]
+[36m(head, rank=0, pid=3913)[0m   1%|          | 5/500 [00:29<46:44,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m   1%|          | 6/500 [00:34<46:15,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m   1%|▏         | 7/500 [00:40<45:54,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m   2%|▏         | 8/500 [00:45<45:22,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m   2%|▏         | 9/500 [00:51<45:08,  5.52s/it]
+  2%|▏         | 10/500 [00:56<44:47,  5.48s/it]
+                                                
+{'loss': '3.221', 'grad_norm': '63.78', 'learning_rate': '7.2e-07', 'epoch': '0.01678'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   2%|▏         | 10/500 [00:56<44:47,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m   2%|▏         | 11/500 [01:02<45:05,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m   2%|▏         | 12/500 [01:07<45:02,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m   3%|▎         | 13/500 [01:13<45:18,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m   3%|▎         | 14/500 [01:19<45:05,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m   3%|▎         | 15/500 [01:24<44:42,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m   3%|▎         | 16/500 [01:29<44:19,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m   3%|▎         | 17/500 [01:35<44:19,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m   4%|▎         | 18/500 [01:41<44:30,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m   4%|▍         | 19/500 [01:46<44:24,  5.54s/it]
+  4%|▍         | 20/500 [01:52<44:05,  5.51s/it]
+                                                
+{'loss': '8.153', 'grad_norm': '27.91', 'learning_rate': '1.52e-06', 'epoch': '0.03356'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   4%|▍         | 20/500 [01:52<44:05,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m   4%|▍         | 21/500 [01:57<44:13,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m   4%|▍         | 22/500 [02:03<44:05,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m   5%|▍         | 23/500 [02:08<44:05,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m   5%|▍         | 24/500 [02:14<44:02,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m   5%|▌         | 25/500 [02:19<43:33,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m   5%|▌         | 26/500 [02:24<43:00,  5.44s/it]
+[36m(head, rank=0, pid=3913)[0m   5%|▌         | 27/500 [02:30<42:52,  5.44s/it]
+[36m(head, rank=0, pid=3913)[0m   6%|▌         | 28/500 [02:35<43:03,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m   6%|▌         | 29/500 [02:41<42:50,  5.46s/it]
+  6%|▌         | 30/500 [02:46<42:38,  5.44s/it]
+                                                
+{'loss': '10.44', 'grad_norm': '32.16', 'learning_rate': '2e-06', 'epoch': '0.05034'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   6%|▌         | 30/500 [02:46<42:38,  5.44s/it]
+[36m(head, rank=0, pid=3913)[0m   6%|▌         | 31/500 [02:52<42:35,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m   6%|▋         | 32/500 [02:57<42:33,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m   7%|▋         | 33/500 [03:03<43:16,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m   7%|▋         | 34/500 [03:09<43:25,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m   7%|▋         | 35/500 [03:14<43:16,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m   7%|▋         | 36/500 [03:20<43:02,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m   7%|▋         | 37/500 [03:25<42:39,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 38/500 [03:31<42:27,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 39/500 [03:36<42:11,  5.49s/it]
+  8%|▊         | 40/500 [03:42<42:10,  5.50s/it]
+                                                
+{'loss': '13.42', 'grad_norm': '17.42', 'learning_rate': '1.996e-06', 'epoch': '0.06711'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 40/500 [03:42<42:10,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 41/500 [03:47<42:26,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 42/500 [03:53<42:07,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m   9%|▊         | 43/500 [03:58<41:54,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m   9%|▉         | 44/500 [04:04<41:37,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m   9%|▉         | 45/500 [04:09<41:40,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m   9%|▉         | 46/500 [04:15<41:29,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m   9%|▉         | 47/500 [04:20<41:16,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  10%|▉         | 48/500 [04:26<41:20,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  10%|▉         | 49/500 [04:31<41:09,  5.48s/it]
+ 10%|█         | 50/500 [04:37<41:23,  5.52s/it]
+                                                
+{'loss': '12.58', 'grad_norm': '31.67', 'learning_rate': '1.987e-06', 'epoch': '0.08389'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  10%|█         | 50/500 [04:37<41:23,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   6%|▋         | 4/63 [00:00<00:01, 38.38it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  13%|█▎        | 8/63 [00:00<00:01, 33.07it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  19%|█▉        | 12/63 [00:00<00:01, 31.83it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  25%|██▌       | 16/63 [00:00<00:01, 31.15it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  32%|███▏      | 20/63 [00:00<00:01, 30.83it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  38%|███▊      | 24/63 [00:00<00:01, 30.63it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  44%|████▍     | 28/63 [00:00<00:01, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  51%|█████     | 32/63 [00:01<00:01, 30.36it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  57%|█████▋    | 36/63 [00:01<00:00, 30.36it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  63%|██████▎   | 40/63 [00:01<00:00, 30.27it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  70%|██████▉   | 44/63 [00:01<00:00, 30.32it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  76%|███████▌  | 48/63 [00:01<00:00, 30.37it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  83%|████████▎ | 52/63 [00:01<00:00, 30.40it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  89%|████████▉ | 56/63 [00:01<00:00, 30.33it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  95%|█████████▌| 60/63 [00:01<00:00, 30.36it/s][A
+                                                
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '11.21', 'eval_runtime': '2.832', 'eval_samples_per_second': '177.9', 'eval_steps_per_second': '22.24', 'epoch': '0.08389'}
+[36m(head, rank=0, pid=3913)[0m 
+ 10%|█         | 50/500 [04:40<41:23,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.36it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  10%|█         | 51/500 [04:45<47:47,  6.39s/it]
+[36m(head, rank=0, pid=3913)[0m  10%|█         | 52/500 [04:51<46:04,  6.17s/it]
+[36m(head, rank=0, pid=3913)[0m  11%|█         | 53/500 [04:56<44:44,  6.01s/it]
+[36m(head, rank=0, pid=3913)[0m  11%|█         | 54/500 [05:02<43:44,  5.89s/it]
+[36m(head, rank=0, pid=3913)[0m  11%|█         | 55/500 [05:08<43:16,  5.83s/it]
+[36m(head, rank=0, pid=3913)[0m  11%|█         | 56/500 [05:13<42:29,  5.74s/it]
+[36m(head, rank=0, pid=3913)[0m  11%|█▏        | 57/500 [05:19<42:18,  5.73s/it]
+[36m(head, rank=0, pid=3913)[0m  12%|█▏        | 58/500 [05:25<42:12,  5.73s/it]
+[36m(head, rank=0, pid=3913)[0m  12%|█▏        | 59/500 [05:30<42:14,  5.75s/it]
+ 12%|█▏        | 60/500 [05:36<41:42,  5.69s/it]
+                                                
+{'loss': '11.12', 'grad_norm': '16.09', 'learning_rate': '1.975e-06', 'epoch': '0.1007'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  12%|█▏        | 60/500 [05:36<41:42,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  12%|█▏        | 61/500 [05:42<41:50,  5.72s/it]
+[36m(head, rank=0, pid=3913)[0m  12%|█▏        | 62/500 [05:47<41:25,  5.68s/it]
+[36m(head, rank=0, pid=3913)[0m  13%|█▎        | 63/500 [05:53<40:58,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  13%|█▎        | 64/500 [05:59<41:15,  5.68s/it]
+[36m(head, rank=0, pid=3913)[0m  13%|█▎        | 65/500 [06:04<41:04,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  13%|█▎        | 66/500 [06:10<40:42,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  13%|█▎        | 67/500 [06:15<40:20,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  14%|█▎        | 68/500 [06:21<40:21,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 69/500 [06:27<40:04,  5.58s/it]
+ 14%|█▍        | 70/500 [06:32<39:48,  5.55s/it]
+                                                
+{'loss': '21.72', 'grad_norm': '44.53', 'learning_rate': '1.958e-06', 'epoch': '0.1174'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 70/500 [06:32<39:48,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 71/500 [06:38<40:01,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 72/500 [06:43<40:12,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  15%|█▍        | 73/500 [06:49<40:09,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  15%|█▍        | 74/500 [06:55<39:55,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  15%|█▌        | 75/500 [07:00<39:55,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  15%|█▌        | 76/500 [07:06<39:35,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  15%|█▌        | 77/500 [07:11<39:15,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  16%|█▌        | 78/500 [07:17<38:59,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  16%|█▌        | 79/500 [07:22<38:47,  5.53s/it]
+ 16%|█▌        | 80/500 [07:28<38:36,  5.52s/it]
+                                                
+{'loss': '29.81', 'grad_norm': '26.55', 'learning_rate': '1.937e-06', 'epoch': '0.1342'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  16%|█▌        | 80/500 [07:28<38:36,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  16%|█▌        | 81/500 [07:33<38:22,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  16%|█▋        | 82/500 [07:39<38:16,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  17%|█▋        | 83/500 [07:44<38:32,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  17%|█▋        | 84/500 [07:50<38:17,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  17%|█▋        | 85/500 [07:56<38:52,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  17%|█▋        | 86/500 [08:01<38:47,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  17%|█▋        | 87/500 [08:07<38:46,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  18%|█▊        | 88/500 [08:12<38:14,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  18%|█▊        | 89/500 [08:18<38:09,  5.57s/it]
+ 18%|█▊        | 90/500 [08:24<37:59,  5.56s/it]
+                                                
+{'loss': '23.39', 'grad_norm': '54.19', 'learning_rate': '1.912e-06', 'epoch': '0.151'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  18%|█▊        | 90/500 [08:24<37:59,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  18%|█▊        | 91/500 [08:29<37:30,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  18%|█▊        | 92/500 [08:35<37:41,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  19%|█▊        | 93/500 [08:40<37:54,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  19%|█▉        | 94/500 [08:46<37:51,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  19%|█▉        | 95/500 [08:52<37:55,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  19%|█▉        | 96/500 [08:57<37:56,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  19%|█▉        | 97/500 [09:03<37:32,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  20%|█▉        | 98/500 [09:08<37:37,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  20%|█▉        | 99/500 [09:14<37:38,  5.63s/it]
+ 20%|██        | 100/500 [09:20<37:28,  5.62s/it]
+                                                 
+{'loss': '20.51', 'grad_norm': '16.12', 'learning_rate': '1.883e-06', 'epoch': '0.1678'}
+[36m(head, rank=0, pid=3913)[0m 
+ 20%|██        | 100/500 [09:20<37:28,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.69it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.83it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.34it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.43it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.08it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.82it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.70it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.62it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.48it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.56it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.57it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '19.16', 'eval_runtime': '2.092', 'eval_samples_per_second': '240.9', 'eval_steps_per_second': '30.11', 'epoch': '0.1678'}
+[36m(head, rank=0, pid=3913)[0m 
+ 20%|██        | 100/500 [09:22<37:28,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.57it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  20%|██        | 101/500 [09:27<41:26,  6.23s/it]
+[36m(head, rank=0, pid=3913)[0m  20%|██        | 102/500 [09:33<39:54,  6.02s/it]
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 103/500 [09:39<39:11,  5.92s/it]
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 104/500 [09:44<38:23,  5.82s/it]
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 105/500 [09:50<38:18,  5.82s/it]
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 106/500 [09:56<38:02,  5.79s/it]
+[36m(head, rank=0, pid=3913)[0m  21%|██▏       | 107/500 [10:01<37:35,  5.74s/it]
+[36m(head, rank=0, pid=3913)[0m  22%|██▏       | 108/500 [10:07<36:59,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  22%|██▏       | 109/500 [10:12<36:43,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  22%|██▏       | 110/500 [10:18<36:43,  5.65s/it]
+                                                 
+{'loss': '20.68', 'grad_norm': '34.16', 'learning_rate': '1.85e-06', 'epoch': '0.1846'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  22%|██▏       | 110/500 [10:18<36:43,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  22%|██▏       | 111/500 [10:24<36:34,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  22%|██▏       | 112/500 [10:29<36:34,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  23%|██▎       | 113/500 [10:35<35:55,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  23%|██▎       | 114/500 [10:40<35:32,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  23%|██▎       | 115/500 [10:46<35:18,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  23%|██▎       | 116/500 [10:51<35:02,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  23%|██▎       | 117/500 [10:56<34:51,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  24%|██▎       | 118/500 [11:02<35:12,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  24%|██▍       | 119/500 [11:08<35:13,  5.55s/it]
+ 24%|██▍       | 120/500 [11:13<34:59,  5.52s/it]
+                                                 
+{'loss': '26.75', 'grad_norm': '31.08', 'learning_rate': '1.813e-06', 'epoch': '0.2013'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  24%|██▍       | 120/500 [11:13<34:59,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  24%|██▍       | 121/500 [11:19<35:21,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  24%|██▍       | 122/500 [11:25<35:33,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  25%|██▍       | 123/500 [11:30<35:03,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  25%|██▍       | 124/500 [11:36<34:48,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  25%|██▌       | 125/500 [11:41<34:55,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  25%|██▌       | 126/500 [11:47<35:02,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  25%|██▌       | 127/500 [11:52<34:43,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  26%|██▌       | 128/500 [11:58<34:37,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  26%|██▌       | 129/500 [12:04<34:35,  5.59s/it]
+ 26%|██▌       | 130/500 [12:09<34:12,  5.55s/it]
+                                                 
+{'loss': '26.56', 'grad_norm': '17.89', 'learning_rate': '1.773e-06', 'epoch': '0.2181'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  26%|██▌       | 130/500 [12:09<34:12,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  26%|██▌       | 131/500 [12:15<34:03,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  26%|██▋       | 132/500 [12:20<34:27,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 133/500 [12:26<34:23,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 134/500 [12:32<34:11,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 135/500 [12:37<34:26,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 136/500 [12:43<34:50,  5.74s/it]
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 137/500 [12:49<34:29,  5.70s/it]
+[36m(head, rank=0, pid=3913)[0m  28%|██▊       | 138/500 [12:55<34:18,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  28%|██▊       | 139/500 [13:00<33:51,  5.63s/it]
+ 28%|██▊       | 140/500 [13:06<33:30,  5.58s/it]
+                                                 
+{'loss': '24.73', 'grad_norm': '12.91', 'learning_rate': '1.729e-06', 'epoch': '0.2349'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  28%|██▊       | 140/500 [13:06<33:30,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  28%|██▊       | 141/500 [13:11<33:05,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  28%|██▊       | 142/500 [13:17<33:17,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  29%|██▊       | 143/500 [13:22<33:21,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  29%|██▉       | 144/500 [13:28<33:32,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  29%|██▉       | 145/500 [13:34<33:19,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  29%|██▉       | 146/500 [13:39<33:07,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  29%|██▉       | 147/500 [13:45<32:56,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  30%|██▉       | 148/500 [13:50<32:35,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  30%|██▉       | 149/500 [13:56<32:26,  5.55s/it]
+ 30%|███       | 150/500 [14:01<32:35,  5.59s/it]
+                                                 
+{'loss': '25.03', 'grad_norm': '50.44', 'learning_rate': '1.682e-06', 'epoch': '0.2517'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  30%|███       | 150/500 [14:02<32:35,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 39.42it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 34.13it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.38it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.11it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.87it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.72it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.60it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.57it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.45it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.49it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.50it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.48it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '26.42', 'eval_runtime': '2.087', 'eval_samples_per_second': '241.5', 'eval_steps_per_second': '30.19', 'epoch': '0.2517'}
+[36m(head, rank=0, pid=3913)[0m 
+ 30%|███       | 150/500 [14:04<32:35,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.48it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  30%|███       | 151/500 [14:09<36:06,  6.21s/it]
+[36m(head, rank=0, pid=3913)[0m  30%|███       | 152/500 [14:15<34:39,  5.97s/it]
+[36m(head, rank=0, pid=3913)[0m  31%|███       | 153/500 [14:20<33:40,  5.82s/it]
+[36m(head, rank=0, pid=3913)[0m  31%|███       | 154/500 [14:26<33:15,  5.77s/it]
+[36m(head, rank=0, pid=3913)[0m  31%|███       | 155/500 [14:31<32:45,  5.70s/it]
+[36m(head, rank=0, pid=3913)[0m  31%|███       | 156/500 [14:37<32:19,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  31%|███▏      | 157/500 [14:43<33:08,  5.80s/it]
+[36m(head, rank=0, pid=3913)[0m  32%|███▏      | 158/500 [14:49<32:58,  5.78s/it]
+[36m(head, rank=0, pid=3913)[0m  32%|███▏      | 159/500 [14:54<32:42,  5.76s/it]
+ 32%|███▏      | 160/500 [15:00<32:25,  5.72s/it]
+                                                 
+{'loss': '24.65', 'grad_norm': '11.84', 'learning_rate': '1.632e-06', 'epoch': '0.2685'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  32%|███▏      | 160/500 [15:00<32:25,  5.72s/it]
+[36m(head, rank=0, pid=3913)[0m  32%|███▏      | 161/500 [15:06<32:56,  5.83s/it]
+[36m(head, rank=0, pid=3913)[0m  32%|███▏      | 162/500 [15:12<32:45,  5.81s/it]
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 163/500 [15:17<32:10,  5.73s/it]
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 164/500 [15:23<31:44,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 165/500 [15:28<31:20,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 166/500 [15:34<31:41,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 167/500 [15:40<31:37,  5.70s/it]
+[36m(head, rank=0, pid=3913)[0m  34%|███▎      | 168/500 [15:46<31:22,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  34%|███▍      | 169/500 [15:51<31:23,  5.69s/it]
+ 34%|███▍      | 170/500 [15:57<31:13,  5.68s/it]
+                                                 
+{'loss': '20.93', 'grad_norm': '15.82', 'learning_rate': '1.58e-06', 'epoch': '0.2852'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  34%|███▍      | 170/500 [15:57<31:13,  5.68s/it]
+[36m(head, rank=0, pid=3913)[0m  34%|███▍      | 171/500 [16:02<30:50,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  34%|███▍      | 172/500 [16:08<30:48,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  35%|███▍      | 173/500 [16:14<30:48,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  35%|███▍      | 174/500 [16:19<30:27,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  35%|███▌      | 175/500 [16:25<30:07,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  35%|███▌      | 176/500 [16:30<30:04,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  35%|███▌      | 177/500 [16:36<29:52,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  36%|███▌      | 178/500 [16:41<29:39,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  36%|███▌      | 179/500 [16:47<29:55,  5.59s/it]
+ 36%|███▌      | 180/500 [16:53<29:58,  5.62s/it]
+                                                 
+{'loss': '33.4', 'grad_norm': '50.62', 'learning_rate': '1.525e-06', 'epoch': '0.302'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  36%|███▌      | 180/500 [16:53<29:58,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  36%|███▌      | 181/500 [16:58<29:34,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  36%|███▋      | 182/500 [17:04<29:34,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  37%|███▋      | 183/500 [17:09<29:35,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  37%|███▋      | 184/500 [17:15<29:45,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  37%|███▋      | 185/500 [17:21<29:46,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  37%|███▋      | 186/500 [17:26<29:25,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  37%|███▋      | 187/500 [17:32<29:02,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  38%|███▊      | 188/500 [17:37<28:48,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  38%|███▊      | 189/500 [17:43<28:39,  5.53s/it]
+ 38%|███▊      | 190/500 [17:48<28:32,  5.52s/it]
+                                                 
+{'loss': '32.73', 'grad_norm': '36.06', 'learning_rate': '1.467e-06', 'epoch': '0.3188'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  38%|███▊      | 190/500 [17:48<28:32,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  38%|███▊      | 191/500 [17:54<28:36,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  38%|███▊      | 192/500 [18:00<28:52,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  39%|███▊      | 193/500 [18:05<28:45,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  39%|███▉      | 194/500 [18:11<28:46,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  39%|███▉      | 195/500 [18:17<29:01,  5.71s/it]
+[36m(head, rank=0, pid=3913)[0m  39%|███▉      | 196/500 [18:22<28:33,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  39%|███▉      | 197/500 [18:28<28:35,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 198/500 [18:34<28:30,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 199/500 [18:39<28:08,  5.61s/it]
+ 40%|████      | 200/500 [18:45<27:50,  5.57s/it]
+                                                 
+{'loss': '28.15', 'grad_norm': '38.81', 'learning_rate': '1.408e-06', 'epoch': '0.3356'}
+[36m(head, rank=0, pid=3913)[0m 
+ 40%|████      | 200/500 [18:45<27:50,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.30it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.87it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.24it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.14it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.93it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.76it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.66it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.56it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.50it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.58it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.50it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.53it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '25.76', 'eval_runtime': '2.089', 'eval_samples_per_second': '241.3', 'eval_steps_per_second': '30.16', 'epoch': '0.3356'}
+[36m(head, rank=0, pid=3913)[0m 
+ 40%|████      | 200/500 [18:47<27:50,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  40%|████      | 201/500 [18:52<30:57,  6.21s/it]
+[36m(head, rank=0, pid=3913)[0m  40%|████      | 202/500 [18:58<29:53,  6.02s/it]
+[36m(head, rank=0, pid=3913)[0m  41%|████      | 203/500 [19:04<29:01,  5.86s/it]
+[36m(head, rank=0, pid=3913)[0m  41%|████      | 204/500 [19:09<28:31,  5.78s/it]
+[36m(head, rank=0, pid=3913)[0m  41%|████      | 205/500 [19:15<28:37,  5.82s/it]
+[36m(head, rank=0, pid=3913)[0m  41%|████      | 206/500 [19:21<28:21,  5.79s/it]
+[36m(head, rank=0, pid=3913)[0m  41%|████▏     | 207/500 [19:26<27:54,  5.71s/it]
+[36m(head, rank=0, pid=3913)[0m  42%|████▏     | 208/500 [19:32<27:55,  5.74s/it]
+[36m(head, rank=0, pid=3913)[0m  42%|████▏     | 209/500 [19:38<27:45,  5.72s/it]
+ 42%|████▏     | 210/500 [19:43<27:28,  5.69s/it]
+                                                 
+{'loss': '25.23', 'grad_norm': '14.1', 'learning_rate': '1.347e-06', 'epoch': '0.3523'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  42%|████▏     | 210/500 [19:43<27:28,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  42%|████▏     | 211/500 [19:49<27:15,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  42%|████▏     | 212/500 [19:55<27:02,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  43%|████▎     | 213/500 [20:00<27:01,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  43%|████▎     | 214/500 [20:06<26:59,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  43%|████▎     | 215/500 [20:12<26:52,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  43%|████▎     | 216/500 [20:17<26:42,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  43%|████▎     | 217/500 [20:23<26:25,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  44%|████▎     | 218/500 [20:28<26:08,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  44%|████▍     | 219/500 [20:34<26:06,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  44%|████▍     | 220/500 [20:39<26:06,  5.60s/it]
+                                                 
+{'loss': '23.09', 'grad_norm': '9.891', 'learning_rate': '1.284e-06', 'epoch': '0.3691'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  44%|████▍     | 220/500 [20:39<26:06,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  44%|████▍     | 221/500 [20:45<25:51,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  44%|████▍     | 222/500 [20:50<25:32,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  45%|████▍     | 223/500 [20:56<25:29,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  45%|████▍     | 224/500 [21:01<25:23,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  45%|████▌     | 225/500 [21:07<25:07,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  45%|████▌     | 226/500 [21:12<25:07,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  45%|████▌     | 227/500 [21:18<25:14,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 228/500 [21:24<25:17,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 229/500 [21:29<25:33,  5.66s/it]
+ 46%|████▌     | 230/500 [21:35<25:29,  5.67s/it]
+                                                 
+{'loss': '24.01', 'grad_norm': '23.14', 'learning_rate': '1.22e-06', 'epoch': '0.3859'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 230/500 [21:35<25:29,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 231/500 [21:41<25:07,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  46%|████▋     | 232/500 [21:46<24:57,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  47%|████▋     | 233/500 [21:52<24:51,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  47%|████▋     | 234/500 [21:57<24:55,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  47%|████▋     | 235/500 [22:03<24:56,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  47%|████▋     | 236/500 [22:09<24:51,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  47%|████▋     | 237/500 [22:14<24:43,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  48%|████▊     | 238/500 [22:20<24:36,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  48%|████▊     | 239/500 [22:26<24:35,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  48%|████▊     | 240/500 [22:32<24:39,  5.69s/it]
+                                                 
+{'loss': '25.79', 'grad_norm': '21.56', 'learning_rate': '1.155e-06', 'epoch': '0.4027'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  48%|████▊     | 240/500 [22:32<24:39,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  48%|████▊     | 241/500 [22:37<24:38,  5.71s/it]
+[36m(head, rank=0, pid=3913)[0m  48%|████▊     | 242/500 [22:43<24:22,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  49%|████▊     | 243/500 [22:48<24:03,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  49%|████▉     | 244/500 [22:54<23:59,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  49%|████▉     | 245/500 [23:00<23:56,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  49%|████▉     | 246/500 [23:05<23:39,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  49%|████▉     | 247/500 [23:11<23:27,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  50%|████▉     | 248/500 [23:16<23:25,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  50%|████▉     | 249/500 [23:22<23:11,  5.55s/it]
+ 50%|█████     | 250/500 [23:27<23:02,  5.53s/it]
+                                                 
+{'loss': '25.1', 'grad_norm': '8.203', 'learning_rate': '1.089e-06', 'epoch': '0.4195'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  50%|█████     | 250/500 [23:27<23:02,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 39.39it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 34.06it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.31it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.56it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.16it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.85it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.58it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.41it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.67it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.57it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.53it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '23.22', 'eval_runtime': '2.086', 'eval_samples_per_second': '241.6', 'eval_steps_per_second': '30.2', 'epoch': '0.4195'}
+[36m(head, rank=0, pid=3913)[0m 
+ 50%|█████     | 250/500 [23:29<23:02,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+                                               [A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+Writing model shards: 100%|██████████| 1/1 [00:08<00:00,  8.52s/it][A
+Writing model shards: 100%|██████████| 1/1 [00:08<00:00,  8.52s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  50%|█████     | 251/500 [23:55<50:15, 12.11s/it]
+[36m(head, rank=0, pid=3913)[0m  50%|█████     | 252/500 [24:00<41:49, 10.12s/it]
+[36m(head, rank=0, pid=3913)[0m  51%|█████     | 253/500 [24:06<35:55,  8.73s/it]
+[36m(head, rank=0, pid=3913)[0m  51%|█████     | 254/500 [24:11<31:52,  7.78s/it]
+[36m(head, rank=0, pid=3913)[0m  51%|█████     | 255/500 [24:17<28:55,  7.08s/it]
+[36m(head, rank=0, pid=3913)[0m  51%|█████     | 256/500 [24:22<26:55,  6.62s/it]
+[36m(head, rank=0, pid=3913)[0m  51%|█████▏    | 257/500 [24:28<25:31,  6.30s/it]
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 258/500 [24:33<24:44,  6.14s/it]
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 259/500 [24:39<23:54,  5.95s/it]
+ 52%|█████▏    | 260/500 [24:45<23:30,  5.88s/it]
+                                                 
+{'loss': '24.61', 'grad_norm': '15.84', 'learning_rate': '1.023e-06', 'epoch': '0.4362'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 260/500 [24:45<23:30,  5.88s/it]
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 261/500 [24:50<22:57,  5.76s/it]
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 262/500 [24:56<22:57,  5.79s/it]
+[36m(head, rank=0, pid=3913)[0m  53%|█████▎    | 263/500 [25:02<22:46,  5.76s/it]
+[36m(head, rank=0, pid=3913)[0m  53%|█████▎    | 264/500 [25:08<22:56,  5.83s/it]
+[36m(head, rank=0, pid=3913)[0m  53%|█████▎    | 265/500 [25:13<22:34,  5.76s/it]
+[36m(head, rank=0, pid=3913)[0m  53%|█████▎    | 266/500 [25:19<22:21,  5.73s/it]
+[36m(head, rank=0, pid=3913)[0m  53%|█████▎    | 267/500 [25:24<21:50,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  54%|█████▎    | 268/500 [25:30<21:36,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  54%|█████▍    | 269/500 [25:35<21:27,  5.57s/it]
+ 54%|█████▍    | 270/500 [25:41<21:10,  5.53s/it]
+                                                 
+{'loss': '22.59', 'grad_norm': '21', 'learning_rate': '9.57e-07', 'epoch': '0.453'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  54%|█████▍    | 270/500 [25:41<21:10,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  54%|█████▍    | 271/500 [25:46<20:59,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  54%|█████▍    | 272/500 [25:52<20:57,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  55%|█████▍    | 273/500 [25:57<20:48,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  55%|█████▍    | 274/500 [26:03<20:48,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  55%|█████▌    | 275/500 [26:09<20:53,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  55%|█████▌    | 276/500 [26:14<20:48,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  55%|█████▌    | 277/500 [26:20<20:53,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  56%|█████▌    | 278/500 [26:26<20:52,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  56%|█████▌    | 279/500 [26:31<20:45,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  56%|█████▌    | 280/500 [26:37<20:41,  5.64s/it]
+                                                 
+{'loss': '21.03', 'grad_norm': '9.727', 'learning_rate': '8.911e-07', 'epoch': '0.4698'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  56%|█████▌    | 280/500 [26:37<20:41,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  56%|█████▌    | 281/500 [26:42<20:27,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  56%|█████▋    | 282/500 [26:48<20:19,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  57%|█████▋    | 283/500 [26:54<20:18,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  57%|█████▋    | 284/500 [26:59<20:08,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  57%|█████▋    | 285/500 [27:05<20:06,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  57%|█████▋    | 286/500 [27:10<19:56,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  57%|█████▋    | 287/500 [27:16<19:44,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  58%|█████▊    | 288/500 [27:21<19:35,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  58%|█████▊    | 289/500 [27:27<19:38,  5.59s/it]
+ 58%|█████▊    | 290/500 [27:33<19:37,  5.61s/it]
+                                                 
+{'loss': '20.06', 'grad_norm': '9.727', 'learning_rate': '8.256e-07', 'epoch': '0.4866'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  58%|█████▊    | 290/500 [27:33<19:37,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  58%|█████▊    | 291/500 [27:38<19:19,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  58%|█████▊    | 292/500 [27:44<19:07,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 293/500 [27:49<19:13,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  59%|█████▉    | 294/500 [27:55<19:00,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  59%|█████▉    | 295/500 [28:00<18:57,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  59%|█████▉    | 296/500 [28:06<18:57,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  59%|█████▉    | 297/500 [28:11<18:38,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  60%|█████▉    | 298/500 [28:17<18:28,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  60%|█████▉    | 299/500 [28:22<18:32,  5.54s/it]
+ 60%|██████    | 300/500 [28:28<18:28,  5.54s/it]
+                                                 
+{'loss': '19.05', 'grad_norm': '10.67', 'learning_rate': '7.609e-07', 'epoch': '0.5034'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  60%|██████    | 300/500 [28:28<18:28,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.71it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.72it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.42it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.58it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.15it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.84it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.70it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.43it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.41it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.49it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '16.67', 'eval_runtime': '2.092', 'eval_samples_per_second': '240.9', 'eval_steps_per_second': '30.11', 'epoch': '0.5034'}
+[36m(head, rank=0, pid=3913)[0m 
+ 60%|██████    | 300/500 [28:30<18:28,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.49it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  60%|██████    | 301/500 [28:35<20:25,  6.16s/it]
+[36m(head, rank=0, pid=3913)[0m  60%|██████    | 302/500 [28:41<19:42,  5.97s/it]
+[36m(head, rank=0, pid=3913)[0m  61%|██████    | 303/500 [28:47<19:38,  5.98s/it]
+[36m(head, rank=0, pid=3913)[0m  61%|██████    | 304/500 [28:53<19:09,  5.86s/it]
+[36m(head, rank=0, pid=3913)[0m  61%|██████    | 305/500 [28:58<18:39,  5.74s/it]
+[36m(head, rank=0, pid=3913)[0m  61%|██████    | 306/500 [29:04<18:15,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  61%|██████▏   | 307/500 [29:09<18:04,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  62%|██████▏   | 308/500 [29:15<17:56,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  62%|██████▏   | 309/500 [29:20<17:53,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  62%|██████▏   | 310/500 [29:26<17:54,  5.65s/it]
+                                                 
+{'loss': '18.1', 'grad_norm': '11.13', 'learning_rate': '6.973e-07', 'epoch': '0.5201'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  62%|██████▏   | 310/500 [29:26<17:54,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  62%|██████▏   | 311/500 [29:31<17:38,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  62%|██████▏   | 312/500 [29:37<17:34,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  63%|██████▎   | 313/500 [29:43<17:20,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  63%|██████▎   | 314/500 [29:48<17:14,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  63%|██████▎   | 315/500 [29:54<17:13,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  63%|██████▎   | 316/500 [29:59<17:04,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  63%|██████▎   | 317/500 [30:05<17:02,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  64%|██████▎   | 318/500 [30:11<17:05,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  64%|██████▍   | 319/500 [30:16<16:49,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  64%|██████▍   | 320/500 [30:22<16:37,  5.54s/it]
+                                                 
+{'loss': '17.37', 'grad_norm': '10.59', 'learning_rate': '6.35e-07', 'epoch': '0.5369'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  64%|██████▍   | 320/500 [30:22<16:37,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  64%|██████▍   | 321/500 [30:27<16:45,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  64%|██████▍   | 322/500 [30:33<16:42,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  65%|██████▍   | 323/500 [30:38<16:26,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  65%|██████▍   | 324/500 [30:44<16:26,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 325/500 [30:50<16:26,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 326/500 [30:55<16:07,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 327/500 [31:01<16:11,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  66%|██████▌   | 328/500 [31:07<16:17,  5.68s/it]
+[36m(head, rank=0, pid=3913)[0m  66%|██████▌   | 329/500 [31:13<16:13,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  66%|██████▌   | 330/500 [31:18<15:59,  5.64s/it]
+                                                 
+{'loss': '15.94', 'grad_norm': '14.95', 'learning_rate': '5.742e-07', 'epoch': '0.5537'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  66%|██████▌   | 330/500 [31:18<15:59,  5.64s/it]
+[36m(head, rank=0, pid=3913)[0m  66%|██████▌   | 331/500 [31:24<15:48,  5.61s/it]
+[36m(head, rank=0, pid=3913)[0m  66%|██████▋   | 332/500 [31:29<15:38,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  67%|██████▋   | 333/500 [31:35<15:33,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  67%|██████▋   | 334/500 [31:40<15:27,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  67%|██████▋   | 335/500 [31:46<15:29,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  67%|██████▋   | 336/500 [31:52<15:29,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  67%|██████▋   | 337/500 [31:58<15:33,  5.73s/it]
+[36m(head, rank=0, pid=3913)[0m  68%|██████▊   | 338/500 [32:03<15:21,  5.69s/it]
+[36m(head, rank=0, pid=3913)[0m  68%|██████▊   | 339/500 [32:09<15:17,  5.70s/it]
+ 68%|██████▊   | 340/500 [32:15<15:13,  5.71s/it]
+                                                 
+{'loss': '15.62', 'grad_norm': '7.699', 'learning_rate': '5.154e-07', 'epoch': '0.5705'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  68%|██████▊   | 340/500 [32:15<15:13,  5.71s/it]
+[36m(head, rank=0, pid=3913)[0m  68%|██████▊   | 341/500 [32:20<15:00,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  68%|██████▊   | 342/500 [32:26<14:48,  5.63s/it]
+[36m(head, rank=0, pid=3913)[0m  69%|██████▊   | 343/500 [32:31<14:37,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  69%|██████▉   | 344/500 [32:37<14:21,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  69%|██████▉   | 345/500 [32:42<14:14,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  69%|██████▉   | 346/500 [32:48<14:17,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  69%|██████▉   | 347/500 [32:53<14:12,  5.57s/it]
+[36m(head, rank=0, pid=3913)[0m  70%|██████▉   | 348/500 [32:59<14:03,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  70%|██████▉   | 349/500 [33:05<14:08,  5.62s/it]
+[36m(head, rank=0, pid=3913)[0m  70%|███████   | 350/500 [33:10<14:07,  5.65s/it]
+                                                 
+{'loss': '15.82', 'grad_norm': '7.652', 'learning_rate': '4.586e-07', 'epoch': '0.5872'}
+[36m(head, rank=0, pid=3913)[0m 
+ 70%|███████   | 350/500 [33:10<14:07,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.48it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.76it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.20it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.58it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.11it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.86it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.68it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.60it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.45it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.44it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.40it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.43it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.49it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.49it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.51it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '14.15', 'eval_runtime': '2.091', 'eval_samples_per_second': '241', 'eval_steps_per_second': '30.12', 'epoch': '0.5872'}
+[36m(head, rank=0, pid=3913)[0m 
+ 70%|███████   | 350/500 [33:13<14:07,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  70%|███████   | 351/500 [33:18<15:31,  6.25s/it]
+[36m(head, rank=0, pid=3913)[0m  70%|███████   | 352/500 [33:24<14:47,  6.00s/it]
+[36m(head, rank=0, pid=3913)[0m  71%|███████   | 353/500 [33:29<14:22,  5.87s/it]
+[36m(head, rank=0, pid=3913)[0m  71%|███████   | 354/500 [33:35<13:58,  5.74s/it]
+[36m(head, rank=0, pid=3913)[0m  71%|███████   | 355/500 [33:40<13:39,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  71%|███████   | 356/500 [33:45<13:26,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 357/500 [33:51<13:20,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  72%|███████▏  | 358/500 [33:57<13:09,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  72%|███████▏  | 359/500 [34:02<13:01,  5.54s/it]
+ 72%|███████▏  | 360/500 [34:07<12:52,  5.52s/it]
+                                                 
+{'loss': '15.29', 'grad_norm': '12.48', 'learning_rate': '4.042e-07', 'epoch': '0.604'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  72%|███████▏  | 360/500 [34:08<12:52,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  72%|███████▏  | 361/500 [34:13<12:42,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  72%|███████▏  | 362/500 [34:18<12:35,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  73%|███████▎  | 363/500 [34:24<12:19,  5.40s/it]
+[36m(head, rank=0, pid=3913)[0m  73%|███████▎  | 364/500 [34:29<12:16,  5.41s/it]
+[36m(head, rank=0, pid=3913)[0m  73%|███████▎  | 365/500 [34:35<12:17,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  73%|███████▎  | 366/500 [34:40<12:08,  5.43s/it]
+[36m(head, rank=0, pid=3913)[0m  73%|███████▎  | 367/500 [34:46<12:12,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  74%|███████▎  | 368/500 [34:51<12:09,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  74%|███████▍  | 369/500 [34:57<12:04,  5.53s/it]
+ 74%|███████▍  | 370/500 [35:02<12:01,  5.55s/it]
+                                                 
+{'loss': '15.08', 'grad_norm': '8.008', 'learning_rate': '3.524e-07', 'epoch': '0.6208'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  74%|███████▍  | 370/500 [35:02<12:01,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  74%|███████▍  | 371/500 [35:08<11:55,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  74%|███████▍  | 372/500 [35:13<11:43,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  75%|███████▍  | 373/500 [35:19<11:38,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  75%|███████▍  | 374/500 [35:24<11:39,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  75%|███████▌  | 375/500 [35:30<11:30,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  75%|███████▌  | 376/500 [35:35<11:19,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  75%|███████▌  | 377/500 [35:41<11:14,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  76%|███████▌  | 378/500 [35:46<11:08,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  76%|███████▌  | 379/500 [35:52<11:01,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  76%|███████▌  | 380/500 [35:57<11:00,  5.51s/it]
+                                                 
+{'loss': '14.11', 'grad_norm': '8.117', 'learning_rate': '3.035e-07', 'epoch': '0.6376'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  76%|███████▌  | 380/500 [35:57<11:00,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  76%|███████▌  | 381/500 [36:03<10:57,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  76%|███████▋  | 382/500 [36:08<10:56,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  77%|███████▋  | 383/500 [36:14<10:46,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  77%|███████▋  | 384/500 [36:19<10:37,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  77%|███████▋  | 385/500 [36:25<10:33,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  77%|███████▋  | 386/500 [36:30<10:26,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  77%|███████▋  | 387/500 [36:36<10:20,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 388/500 [36:41<10:15,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 389/500 [36:47<10:03,  5.44s/it]
+ 78%|███████▊  | 390/500 [36:52<09:57,  5.43s/it]
+                                                 
+{'loss': '13.67', 'grad_norm': '6.785', 'learning_rate': '2.576e-07', 'epoch': '0.6544'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 390/500 [36:52<09:57,  5.43s/it]
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 391/500 [36:57<09:52,  5.43s/it]
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 392/500 [37:03<09:43,  5.40s/it]
+[36m(head, rank=0, pid=3913)[0m  79%|███████▊  | 393/500 [37:08<09:37,  5.40s/it]
+[36m(head, rank=0, pid=3913)[0m  79%|███████▉  | 394/500 [37:14<09:39,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  79%|███████▉  | 395/500 [37:19<09:34,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  79%|███████▉  | 396/500 [37:25<09:28,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  79%|███████▉  | 397/500 [37:30<09:27,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  80%|███████▉  | 398/500 [37:36<09:24,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  80%|███████▉  | 399/500 [37:41<09:15,  5.50s/it]
+ 80%|████████  | 400/500 [37:47<09:09,  5.49s/it]
+                                                 
+{'loss': '14.03', 'grad_norm': '8.07', 'learning_rate': '2.149e-07', 'epoch': '0.6711'}
+[36m(head, rank=0, pid=3913)[0m 
+ 80%|████████  | 400/500 [37:47<09:09,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.78it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.70it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 31.95it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.35it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.07it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.82it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.65it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.61it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.56it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.49it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.51it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.50it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.46it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '12.19', 'eval_runtime': '2.094', 'eval_samples_per_second': '240.7', 'eval_steps_per_second': '30.09', 'epoch': '0.6711'}
+[36m(head, rank=0, pid=3913)[0m 
+ 80%|████████  | 400/500 [37:49<09:09,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.46it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  80%|████████  | 401/500 [37:54<10:06,  6.12s/it]
+[36m(head, rank=0, pid=3913)[0m  80%|████████  | 402/500 [38:00<09:38,  5.90s/it]
+[36m(head, rank=0, pid=3913)[0m  81%|████████  | 403/500 [38:05<09:18,  5.76s/it]
+[36m(head, rank=0, pid=3913)[0m  81%|████████  | 404/500 [38:11<09:04,  5.67s/it]
+[36m(head, rank=0, pid=3913)[0m  81%|████████  | 405/500 [38:16<08:50,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  81%|████████  | 406/500 [38:22<08:40,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  81%|████████▏ | 407/500 [38:27<08:27,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  82%|████████▏ | 408/500 [38:32<08:20,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m  82%|████████▏ | 409/500 [38:38<08:17,  5.47s/it]
+ 82%|████████▏ | 410/500 [38:43<08:14,  5.50s/it]
+                                                 
+{'loss': '13.87', 'grad_norm': '9.359', 'learning_rate': '1.757e-07', 'epoch': '0.6879'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  82%|████████▏ | 410/500 [38:43<08:14,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  82%|████████▏ | 411/500 [38:49<08:08,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  82%|████████▏ | 412/500 [38:54<08:08,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  83%|████████▎ | 413/500 [39:00<07:59,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  83%|████████▎ | 414/500 [39:05<07:51,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  83%|████████▎ | 415/500 [39:11<07:50,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  83%|████████▎ | 416/500 [39:17<07:48,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  83%|████████▎ | 417/500 [39:22<07:39,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  84%|████████▎ | 418/500 [39:28<07:34,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 419/500 [39:33<07:29,  5.55s/it]
+ 84%|████████▍ | 420/500 [39:39<07:22,  5.53s/it]
+                                                 
+{'loss': '13.09', 'grad_norm': '7.75', 'learning_rate': '1.401e-07', 'epoch': '0.7047'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 420/500 [39:39<07:22,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 421/500 [39:44<07:14,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 422/500 [39:50<07:09,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  85%|████████▍ | 423/500 [39:55<07:00,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  85%|████████▍ | 424/500 [40:01<06:56,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  85%|████████▌ | 425/500 [40:06<06:52,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  85%|████████▌ | 426/500 [40:12<06:46,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  85%|████████▌ | 427/500 [40:17<06:38,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  86%|████████▌ | 428/500 [40:23<06:36,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  86%|████████▌ | 429/500 [40:28<06:31,  5.51s/it]
+ 86%|████████▌ | 430/500 [40:34<06:24,  5.49s/it]
+                                                 
+{'loss': '12.57', 'grad_norm': '6.609', 'learning_rate': '1.082e-07', 'epoch': '0.7215'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  86%|████████▌ | 430/500 [40:34<06:24,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  86%|████████▌ | 431/500 [40:39<06:18,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  86%|████████▋ | 432/500 [40:45<06:14,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  87%|████████▋ | 433/500 [40:50<06:09,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  87%|████████▋ | 434/500 [40:55<05:59,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m  87%|████████▋ | 435/500 [41:01<05:54,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m  87%|████████▋ | 436/500 [41:07<05:53,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  87%|████████▋ | 437/500 [41:12<05:46,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  88%|████████▊ | 438/500 [41:18<05:41,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  88%|████████▊ | 439/500 [41:23<05:35,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  88%|████████▊ | 440/500 [41:28<05:26,  5.45s/it]
+                                                 
+{'loss': '12.7', 'grad_norm': '6.207', 'learning_rate': '8.029e-08', 'epoch': '0.7383'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  88%|████████▊ | 440/500 [41:28<05:26,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m  88%|████████▊ | 441/500 [41:34<05:19,  5.42s/it]
+[36m(head, rank=0, pid=3913)[0m  88%|████████▊ | 442/500 [41:39<05:16,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  89%|████████▊ | 443/500 [41:45<05:12,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  89%|████████▉ | 444/500 [41:50<05:08,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  89%|████████▉ | 445/500 [41:56<05:01,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  89%|████████▉ | 446/500 [42:01<04:54,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m  89%|████████▉ | 447/500 [42:06<04:46,  5.41s/it]
+[36m(head, rank=0, pid=3913)[0m  90%|████████▉ | 448/500 [42:12<04:43,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  90%|████████▉ | 449/500 [42:18<04:39,  5.48s/it]
+ 90%|█████████ | 450/500 [42:23<04:31,  5.43s/it]
+                                                 
+{'loss': '12.75', 'grad_norm': '7.262', 'learning_rate': '5.635e-08', 'epoch': '0.755'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 450/500 [42:23<04:31,  5.43s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.77it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.84it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.07it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.55it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.11it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.89it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.78it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.69it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.65it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.55it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.52it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.55it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.54it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.50it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.48it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '11.55', 'eval_runtime': '2.087', 'eval_samples_per_second': '241.5', 'eval_steps_per_second': '30.18', 'epoch': '0.755'}
+[36m(head, rank=0, pid=3913)[0m 
+ 90%|█████████ | 450/500 [42:25<04:31,  5.43s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.48it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m                                                [A
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 451/500 [42:30<04:57,  6.07s/it]
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 452/500 [42:36<04:41,  5.87s/it]
+[36m(head, rank=0, pid=3913)[0m  91%|█████████ | 453/500 [42:41<04:30,  5.76s/it]
+[36m(head, rank=0, pid=3913)[0m  91%|█████████ | 454/500 [42:47<04:20,  5.65s/it]
+[36m(head, rank=0, pid=3913)[0m  91%|█████████ | 455/500 [42:52<04:11,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  91%|█████████ | 456/500 [42:58<04:06,  5.59s/it]
+[36m(head, rank=0, pid=3913)[0m  91%|█████████▏| 457/500 [43:04<04:03,  5.66s/it]
+[36m(head, rank=0, pid=3913)[0m  92%|█████████▏| 458/500 [43:09<03:55,  5.60s/it]
+[36m(head, rank=0, pid=3913)[0m  92%|█████████▏| 459/500 [43:15<03:47,  5.56s/it]
+ 92%|█████████▏| 460/500 [43:20<03:42,  5.56s/it]
+                                                 
+{'loss': '13.15', 'grad_norm': '6.531', 'learning_rate': '3.654e-08', 'epoch': '0.7718'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  92%|█████████▏| 460/500 [43:20<03:42,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  92%|█████████▏| 461/500 [43:25<03:33,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  92%|█████████▏| 462/500 [43:31<03:26,  5.44s/it]
+[36m(head, rank=0, pid=3913)[0m  93%|█████████▎| 463/500 [43:36<03:23,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  93%|█████████▎| 464/500 [43:42<03:17,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  93%|█████████▎| 465/500 [43:47<03:10,  5.44s/it]
+[36m(head, rank=0, pid=3913)[0m  93%|█████████▎| 466/500 [43:53<03:06,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  93%|█████████▎| 467/500 [43:58<03:03,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  94%|█████████▎| 468/500 [44:04<02:56,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  94%|█████████▍| 469/500 [44:09<02:50,  5.51s/it]
+ 94%|█████████▍| 470/500 [44:15<02:45,  5.53s/it]
+                                                 
+{'loss': '12.3', 'grad_norm': '6.367', 'learning_rate': '2.095e-08', 'epoch': '0.7886'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  94%|█████████▍| 470/500 [44:15<02:45,  5.53s/it]
+[36m(head, rank=0, pid=3913)[0m  94%|█████████▍| 471/500 [44:20<02:39,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  94%|█████████▍| 472/500 [44:26<02:33,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m  95%|█████████▍| 473/500 [44:31<02:28,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  95%|█████████▍| 474/500 [44:37<02:22,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  95%|█████████▌| 475/500 [44:42<02:17,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  95%|█████████▌| 476/500 [44:48<02:11,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m  95%|█████████▌| 477/500 [44:53<02:06,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  96%|█████████▌| 478/500 [44:59<02:00,  5.48s/it]
+[36m(head, rank=0, pid=3913)[0m  96%|█████████▌| 479/500 [45:04<01:55,  5.48s/it]
+ 96%|█████████▌| 480/500 [45:10<01:51,  5.55s/it]
+                                                 
+{'loss': '12.4', 'grad_norm': '6.059', 'learning_rate': '9.63e-09', 'epoch': '0.8054'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  96%|█████████▌| 480/500 [45:10<01:51,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  96%|█████████▌| 481/500 [45:16<01:46,  5.58s/it]
+[36m(head, rank=0, pid=3913)[0m  96%|█████████▋| 482/500 [45:21<01:39,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 483/500 [45:27<01:34,  5.55s/it]
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 484/500 [45:32<01:29,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 485/500 [45:38<01:22,  5.49s/it]
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 486/500 [45:43<01:15,  5.43s/it]
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 487/500 [45:48<01:10,  5.44s/it]
+[36m(head, rank=0, pid=3913)[0m  98%|█████████▊| 488/500 [45:54<01:04,  5.40s/it]
+[36m(head, rank=0, pid=3913)[0m  98%|█████████▊| 489/500 [45:59<00:59,  5.41s/it]
+[36m(head, rank=0, pid=3913)[0m  98%|█████████▊| 490/500 [46:05<00:54,  5.46s/it]
+                                                 
+{'loss': '12.54', 'grad_norm': '6.566', 'learning_rate': '2.645e-09', 'epoch': '0.8221'}
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  98%|█████████▊| 490/500 [46:05<00:54,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  98%|█████████▊| 491/500 [46:10<00:49,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m  98%|█████████▊| 492/500 [46:15<00:43,  5.45s/it]
+[36m(head, rank=0, pid=3913)[0m  99%|█████████▊| 493/500 [46:21<00:38,  5.51s/it]
+[36m(head, rank=0, pid=3913)[0m  99%|█████████▉| 494/500 [46:27<00:33,  5.54s/it]
+[36m(head, rank=0, pid=3913)[0m  99%|█████████▉| 495/500 [46:32<00:27,  5.52s/it]
+[36m(head, rank=0, pid=3913)[0m  99%|█████████▉| 496/500 [46:38<00:22,  5.56s/it]
+[36m(head, rank=0, pid=3913)[0m  99%|█████████▉| 497/500 [46:43<00:16,  5.50s/it]
+[36m(head, rank=0, pid=3913)[0m 100%|█████████▉| 498/500 [46:49<00:10,  5.46s/it]
+[36m(head, rank=0, pid=3913)[0m 100%|█████████▉| 499/500 [46:54<00:05,  5.48s/it]
+100%|██████████| 500/500 [47:00<00:00,  5.47s/it]
+                                                 
+{'loss': '12.94', 'grad_norm': '6.414', 'learning_rate': '2.187e-11', 'epoch': '0.8389'}
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 500/500 [47:00<00:00,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   0%|          | 0/63 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m   8%|▊         | 5/63 [00:00<00:01, 38.99it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  14%|█▍        | 9/63 [00:00<00:01, 33.84it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  21%|██        | 13/63 [00:00<00:01, 32.20it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  27%|██▋       | 17/63 [00:00<00:01, 31.49it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  33%|███▎      | 21/63 [00:00<00:01, 31.16it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  40%|███▉      | 25/63 [00:00<00:01, 30.80it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  46%|████▌     | 29/63 [00:00<00:01, 30.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  52%|█████▏    | 33/63 [00:01<00:00, 30.61it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  59%|█████▊    | 37/63 [00:01<00:00, 30.40it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  65%|██████▌   | 41/63 [00:01<00:00, 30.48it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  71%|███████▏  | 45/63 [00:01<00:00, 30.46it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  78%|███████▊  | 49/63 [00:01<00:00, 30.55it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  84%|████████▍ | 53/63 [00:01<00:00, 30.55it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  90%|█████████ | 57/63 [00:01<00:00, 30.55it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m  97%|█████████▋| 61/63 [00:01<00:00, 30.53it/s][A
+                                                 
+[36m(head, rank=0, pid=3913)[0m 
+                                               
+[A{'eval_loss': '11.46', 'eval_runtime': '2.092', 'eval_samples_per_second': '240.9', 'eval_steps_per_second': '30.11', 'epoch': '0.8389'}
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 500/500 [47:02<00:00,  5.47s/it]
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 63/63 [00:02<00:00, 30.53it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+                                               [A
+[36m(head, rank=0, pid=3913)[0m 
+[36m(head, rank=0, pid=3913)[0m Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3913)[0m 
+Writing model shards: 100%|██████████| 1/1 [00:08<00:00,  8.64s/it][A
+Writing model shards: 100%|██████████| 1/1 [00:08<00:00,  8.64s/it]
+[36m(head, rank=0, pid=3913)[0m 
+                                                 
+{'train_runtime': '2846', 'train_samples_per_second': '1.406', 'train_steps_per_second': '0.176', 'train_loss': '18.64', 'epoch': '0.8389'}
+[36m(head, rank=0, pid=3913)[0m 
+100%|██████████| 500/500 [47:21<00:00,  5.47s/it]
+100%|██████████| 500/500 [47:21<00:00,  5.68s/it]
+[36m(head, rank=0, pid=3913)[0m [Done] Training complete — 500 steps finished.
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO comm 0x124060d0 rank 0 nranks 2 cudaDev 0 busId 8d000 - Destroy COMPLETE
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO comm 0x131103d0 rank 1 nranks 2 cudaDev 0 busId 8d000 - Destroy COMPLETE
+[36m(head, rank=0, pid=3913)[0m ddp-run-7acfa6c8-head:5762:5762 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ddp-run-7acfa6c8-worker1:4609:4609 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[36m(head, rank=0, pid=3913)[0m + __skypilot_user_exit_code=0
+[36m(head, rank=0, pid=3913)[0m ++ findmnt -t fuse.rclone --noheading
+[36m(head, rank=0, pid=3913)[0m ++ wc -l
+[36m(head, rank=0, pid=3913)[0m + '[' 0 -gt 0 ']'
+[36m(head, rank=0, pid=3913)[0m + exit 0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + __skypilot_user_exit_code=0
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ++ findmnt -t fuse.rclone --noheading
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m ++ wc -l
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + '[' 0 -gt 0 ']'
+[36m(worker1, rank=1, pid=3629, ip=10.0.80.131)[0m + exit 0
+[0m[32m✓ Job finished (status: SUCCEEDED).[0m[0m
